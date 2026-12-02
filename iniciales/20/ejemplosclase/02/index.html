@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Veterinaria - Clases y Objetos</title>
+    <style>
+        * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f8f6f0;
+    background-image: radial-gradient(#d5d0c5 1.5px, transparent 1.5px);
+    background-size: 24px 24px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 720px;
+}
+
+.titulo-principal {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.titulo-principal .icono {
+    font-size: 2rem;
+}
+
+.titulo-principal h1 {
+    color: #0d3b2e;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* Estilo de la ventana tipo terminal */
+.terminal {
+    background-color: #141f1a;
+    border-radius: 12px;
+    box-shadow: 10px 10px 0px #1e4638;
+    padding: 24px 30px;
+    color: #4ade80;
+    font-family: 'Consolas', 'Courier New', monospace;
+}
+
+.terminal-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 16px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #24382f;
+}
+
+.puntos {
+    display: flex;
+    gap: 8px;
+}
+
+.puntos span {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #6b8e7b;
+}
+
+.terminal-titulo {
+    color: #8ba898;
+    font-size: 0.85rem;
+    letter-spacing: 1.5px;
+}
+
+.terminal-body pre {
+    font-family: inherit;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    white-space: pre-wrap; /* Permite que las líneas largas bajen sin desbordar */
+}
+    </style>
+</head>
+<body>
+
+    <main class="contenedor">
+        <header class="titulo-principal">
+            <span class="icono">🐾</span>
+            <h1>Clínica Veterinaria</h1>
+        </header>
+
+        <section class="terminal">
+            <div class="terminal-header">
+                <div class="puntos">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <span class="terminal-titulo">REGISTRO DE PACIENTES</span>
+            </div>
+            
+            <div class="terminal-body">
+                <pre id="consola"></pre>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

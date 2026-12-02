@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagrama de Clases y Objetos en JS</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #222;
+            padding: 2rem;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            color: #1a365d;
+            margin-bottom: 0.4rem;
+        }
+
+        header p {
+            color: #4a5568;
+            font-size: 1.1rem;
+        }
+
+        #contenedor-principal {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .bloque h2 {
+            color: #1b6ca8;
+            border-bottom: 2px solid #1b6ca8;
+            padding-bottom: 0.3rem;
+            margin-bottom: 1rem;
+        }
+
+        .grid-objetos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+        }
+
+        /* Tarjetas generadas por obtenerDatos() */
+        .tarjeta-objeto {
+            background-color: #e6f4ea;
+            border: 2px solid #1e8e3e;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .tarjeta-objeto h3 {
+            background-color: #d2ebd8;
+            color: #134e26;
+            padding: 0.75rem 1rem;
+            font-size: 1.1rem;
+            border-bottom: 2px solid #1e8e3e;
+            text-align: center;
+        }
+
+        .tarjeta-objeto ul {
+            list-style: none;
+            padding: 1rem;
+        }
+
+        .tarjeta-objeto li {
+            margin-bottom: 0.4rem;
+            font-size: 0.95rem;
+        }
+
+        .tarjeta-objeto li:last-child {
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Diagrama de Clases y de Objetos en JavaScript</h1>
+        <p>Tres clases con dos objetos instanciados por clase</p>
+    </header>
+
+    <main id="contenedor-principal">
+        <section class="bloque">
+            <h2>Personas</h2>
+            <div id="personas" class="grid-objetos"></div>
+        </section>
+
+        <section class="bloque">
+            <h2>Productos</h2>
+            <div id="productos" class="grid-objetos"></div>
+        </section>
+
+        <section class="bloque">
+            <h2>Mascotas</h2>
+            <div id="mascotas" class="grid-objetos"></div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
